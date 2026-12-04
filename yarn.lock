@@ -1278,7 +1278,7 @@ mongodb@*:
     bson "^6.10.1"
     mongodb-connection-string-url "^3.0.0"
 
-mongodb@7.9.1:
+mongodb@7.9.1, mongodb@~7.9:
   version "7.9.1"
   resolved "https://registry.yarnpkg.com/mongodb/-/mongodb-7.9.1.tgz#ed40b18d292d6065d58adb9284407e5909830d20"
   integrity sha512-OWtk/bcf8tx4Qe6lB8OsMksOwGGhC2FH+zl5UNwE+L7uz2VQDhCcnJThAvInEaBrEDaSsUWlMRbuFR4/TjF44w==
@@ -1297,13 +1297,13 @@ mongodb@~7.8:
     mongodb-connection-string-url "^7.0.2"
 
 mongoose@*:
-  version "9.12.1"
-  resolved "https://registry.yarnpkg.com/mongoose/-/mongoose-9.12.1.tgz#981a019b94410190f66f633dd67a27421e248fd6"
-  integrity sha512-wPw1NKurTDShT+kr/JJvhdwPKIJkxFJv5GEbv++QahN8snPR9Fp/BFg6nQbbCyUHBB8DexwwlCQW6SfBD99QCg==
+  version "9.13.2"
+  resolved "https://registry.yarnpkg.com/mongoose/-/mongoose-9.13.2.tgz#eb17f85a57a050de8f33db01058f7b1e0bfed69b"
+  integrity sha512-feQdih/gpEsJmbsI/DkC8hHj6Fmh+HAh4ll7nezQx4eiKctKl8Yr6aQnDyQpsWDxCwbA3r/V5mr5vHEWfuwtqA==
   dependencies:
     "@standard-schema/spec" "^1.1.0"
     kareem "3.4.1"
-    mongodb "~7.8"
+    mongodb "~7.9"
     mpath "0.9.0"
     mquery "6.0.1"
     ms "2.1.3"
